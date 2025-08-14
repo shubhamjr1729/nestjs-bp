@@ -1,6 +1,6 @@
 {
   "collection": "@nestjs/schematics",
-  "sourceRoot": "apps/auth/src",
+  "sourceRoot": "apps/control-panel/src",
   "projects": {
     "boat": {
       "type": "library",
@@ -19,12 +19,21 @@
       "compilerOptions": {
         "tsConfigPath": "apps/auth/tsconfig.app.json"
       }
+    },
+    "control-panel": {
+      "type": "application",
+      "root": "apps/control-panel",
+      "entryFile": "main",
+      "sourceRoot": "apps/control-panel/src",
+      "compilerOptions": {
+        "tsConfigPath": "apps/control-panel/tsconfig.app.json"
+      }
     }
   },
   "compilerOptions": {
-    "webpack": true,
-    "tsConfigPath": "apps/auth/tsconfig.app.json"
+    "webpack": false,
+    "tsConfigPath": "apps/tsconfig.app.json"
   },
   "monorepo": true,
-  "root": "apps/auth"
+  "root": "apps/control-panel"
 }

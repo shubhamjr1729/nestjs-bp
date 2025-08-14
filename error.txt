@@ -1,0 +1,18 @@
+if build not working
+1. webpack:false (we will use ts-node one to one file mappping conversion)
+2.  "compilerOptions": {
+    "webpack": false,
+    "tsConfigPath": "apps/tsconfig.app.json" I used this "tsConfigPath": "apps/auth/tsconfig.app.json"
+  },
+like if dont specify any project to build, npm run auth, then in nest-cli.json it will try to find the auth tsconfig file 
+if nest build only then it will try to find the global tsconfig
+
+3. command error
+1. const fileName = './dist/apps/control-panel/src/module.js'; always correct file extension
+2.  const app = await core_1.NestFactory.createApplicationContext(
+      app_1.ControlPanelModule,
+      {
+        logger: true,
+      },
+    ); always use correct module name, let say here it was app_1.ControlPanelModule but i was using app_1.Appmodule
+4.  list : command not found see if you have imported boatModule and ConsoleModule in ControlPanelModule

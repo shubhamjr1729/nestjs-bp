@@ -1,0 +1,5 @@
+monorepo
+build setup
+db setup (config and objection)
+boat module import 
+command setup

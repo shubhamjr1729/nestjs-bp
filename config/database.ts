@@ -7,10 +7,10 @@ export default registerAs(
   () =>
     ({
       isGlobal: true,
-      default: 'mysql2',
+      default: 'pg',
       connections: {
-        mysql2: {
-          client: 'mysql2',
+        pg: {
+          client: 'pg',
           debug: !!+process.env.DB_DEBUG,
           connection: {
             host: process.env.DB_HOST,
@@ -27,5 +27,5 @@ export default registerAs(
           ...knexSnakeCaseMappers(),
         },
       },
-    } as DatabaseOptions),
+    }) as DatabaseOptions,
 );
